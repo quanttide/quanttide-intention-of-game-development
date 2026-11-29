@@ -12,4 +12,6 @@
 
 ### 新增
 
+- `qtgame-love/index.md`：量潮恋爱游戏意图，自创始人主体仓 `quanttide-intention-of-founder` 的 `qtgame-love/` 迁入；README 收录同步
+- `qtgame-war/`：豫东战役战棋作战指令结构化意图（模板、数据样例、示意图与讨论稿），自创始人主体仓 `quanttide-roadmap-of-founder` 的 `game/` 迁入；README 收录同步
 - 仓库初始化：README、CHANGELOG 与许可
